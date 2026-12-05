@@ -15,62 +15,82 @@
 <br><br>
 
 <a href="https://github.com/SlimanKhan?tab=repositories">
-  <img src="https://img.shields.io/badge/PROJECTS-Explore-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects">
+  <img src="https://img.shields.io/badge/Projects-Explore-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Explore projects">
 </a>
-&nbsp;
-<a href="https://github.com/SlimanKhan">
-  <img src="https://komarev.com/ghpvc/?username=SlimanKhan&style=for-the-badge&color=7C3AED&label=PROFILE+VIEWS" alt="Profile views">
+<!-- TODO: replace the links below with your real ones, or delete a badge you don't use -->
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:YOUR-EMAIL@example.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
 </div>
 
 ---
 
-## About
+## 👋 About Me
 
-I'm **Sliman Khan**, a mobile application developer interested in creating practical, reliable, and user-friendly mobile experiences.
+I'm **Sliman Khan**, a mobile application developer who builds practical, reliable, and user-friendly apps. I work with native Android and cross-platform frameworks, and I care about the backend services and data that make an app useful in the real world.
 
-My work and learning focus on native Android development and cross-platform applications, along with the services and data layers that support them.
+| | |
+|---|---|
+| 📱 **Android** | Java, Kotlin |
+| 🧩 **Cross-platform** | Flutter, Dart |
+| ☁️ **Backend & APIs** | Firebase, REST APIs |
+| 🗄️ **Database** | MySQL |
+| 🎓 **Background** | Final-year university project on secure offline verification |
 
-- **Android:** Java and Kotlin
-- **Cross-platform:** Flutter and Dart
-- **Backend integration:** REST APIs and Firebase
-- **Database:** MySQL
+> 💡 **Currently:** building mobile apps and sharpening my skills in clean architecture, app security, and cross-platform development.
 
-I enjoy turning ideas into useful applications and continuously improving my development skills.
+---
 
-## Technology stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,kotlin,flutter,dart,firebase,mysql,androidstudio,git,github,postman&perline=5" alt="Java, Kotlin, Flutter, Dart, Firebase, MySQL, Android Studio, Git, GitHub and Postman">
+<img src="https://skillicons.dev/icons?i=java,kotlin,flutter,dart,firebase,mysql,androidstudio,git,github,postman&perline=10" alt="Java, Kotlin, Flutter, Dart, Firebase, MySQL, Android Studio, Git, GitHub and Postman">
 
 </div>
 
-## Selected projects
+---
 
-### Secure SZU Offline Verification System
-**Kotlin · Android**
+## 🚀 Featured Projects
 
-An Android application developed as a university final project, focused on secure offline verification.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🔐 Secure SZU Offline Verification</h3>
+      <p>University final-year project: an Android app focused on secure verification that works without an internet connection.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+      </p>
+      <a href="https://github.com/SlimanKhan/Secure-SZU-Offline-Verification-System">View repository →</a>
+    </td>
+    <td width="33%" valign="top">
+      <h3>📚 Nibras</h3>
+      <p>A learning app for managing courses and accessing educational content on mobile.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter">
+        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart">
+      </p>
+      <em>🔒 Private repository</em>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🏋️ GYM App</h3>
+      <p>An Android app built for gym users to support their fitness routine.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android">
+      </p>
+      <a href="https://github.com/SlimanKhan/GYM-App">View repository →</a>
+    </td>
+  </tr>
+</table>
 
-[View repository](https://github.com/SlimanKhan/Secure-SZU-Offline-Verification-System)
+---
 
-### Nibras Application
-**Flutter · Dart**
-
-A mobile application for learning, managing courses, and accessing educational content.
-
-*This repository is private, so its source code is not publicly available.*
-
-### GYM-App
-**Android**
-
-An Android application project for gym users.
-
-[View repository](https://github.com/SlimanKhan/GYM-App)
-
-## GitHub activity
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -88,10 +108,18 @@ An Android application project for gym users.
 
 ---
 
+## 🤝 Let's Connect
+
+I'm open to collaboration, internships, and mobile development opportunities. If you have an idea or a project, feel free to reach out.
+
 <div align="center">
 
-**Build thoughtfully. Keep learning. Ship useful things.**
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:YOUR-EMAIL@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://github.com/SlimanKhan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
-<a href="https://github.com/SlimanKhan">GitHub · SlimanKhan</a>
+<br><br>
+
+**Build thoughtfully. Keep learning. Ship useful things.**
 
 </div>
